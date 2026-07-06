@@ -1,0 +1,22 @@
+[ req ]
+default_bits = 2048
+prompt = no
+default_md = sha256
+distinguished_name = dn
+x509_extensions = v3_req
+
+[ dn ]
+C = FR
+O = Atelier
+CN = PythonOPCUAClient
+
+[ v3_req ]
+keyUsage = digitalSignature, keyEncipherment
+extendedKeyUsage = clientAuth
+basicConstraints = CA:FALSE
+
+subjectAltName = URI:urn:PythonOPCUAClient
+
+[ alt_names ]
+URI.1 = urn:PythonOPCUAClient
+DNS.1 = localhost

@@ -1,0 +1,12 @@
+opcua:
+  url: "opc.tcp://192.168.56.149:4840/HEIDENHAIN/NC"
+  application_uri: "urn:PythonOPCUAClient"
+
+security:
+  cert_path: "certificats/client/clientOwnX509cert.der"
+  key_path: "certificats/client/client_privKey.pem"
+  server_cert: "certificats/server/heopcua-server.der"
+
+auth:
+  username: "oemopcuabk"
+  password: "1234"
